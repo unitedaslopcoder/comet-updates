@@ -1,9 +1,14 @@
 {
-  "version": "0.0.1",
-  "date": "2026-11-26",
-  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/release/Comet-Setup-0.0.1.exe",
-  "sha512": "6fa80761bcd68c794d5614c40772f62e5186e233e851e1458a4e4b2bfd6318eadd7b1eec72a35ddf792c8630625b0e7dfa0fc7f65f570aa58bc7bfe7f4aad147",
+  "version": "0.0.2",
+  "date": "2026-12-01",
+  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/update/Comet-0.0.2-x64.exe",
   "notes": [
-    "First public alpha build of Comet."
+    "Fixed shuffle killing autoplay at a song's end (wrong song or silent stop inside playlists).",
+    "Shuffle and repeat now stay on across restarts.",
+    "The app now reliably continues your last song and position after a restart.",
+    "Background blur can now be turned all the way down to 0.",
+    "Fixed settings categories landing one section early.",
+    "The song + menu is compact and no longer covers the player controls.",
+    "New app icon with far fewer dots."
   ]
 }
