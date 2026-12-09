@@ -1,14 +1,8 @@
 {
-  "version": "0.0.2",
-  "date": "2026-12-01",
-  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/update/Comet-0.0.2-x64.exe",
+  "version": "0.0.3",
+  "date": "2026-12-09",
   "notes": [
-    "Fixed shuffle killing autoplay at a song's end (wrong song or silent stop inside playlists).",
-    "Shuffle and repeat now stay on across restarts.",
-    "The app now reliably continues your last song and position after a restart.",
-    "Background blur can now be turned all the way down to 0.",
-    "Fixed settings categories landing one section early.",
-    "The song + menu is compact and no longer covers the player controls.",
-    "New app icon with far fewer dots."
+    "Pressing F again after opening lyrics fullscreen now returns to the page you came from.",
+    "Instrumentals, remixes and live versions are no longer treated as the same song when adding them."
   ]
 }
