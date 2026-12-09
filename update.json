@@ -1,6 +1,8 @@
 {
   "version": "0.0.3",
   "date": "2026-12-09",
+  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/v0.0.3/Comet-0.0.3-x64.exe",
+  "sha512": "dfede420253b7d6775126bab8f64c2bd4e36c1927a4a759fb5055a21cd9a196028012e928ef78372df229e1d6e0e41a29333d2ad7ba82b5a8b72c1e210bd58",
   "notes": [
     "Pressing F again after opening lyrics fullscreen now returns to the page you came from.",
     "Instrumentals, remixes and live versions are no longer treated as the same song when adding them."
