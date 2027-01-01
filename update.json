@@ -1,14 +1,15 @@
 {
-  "version": "0.0.4",
+  "version": "0.0.5",
   "date": "2027-01-01",
-  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.4/Comet-0.0.4-x64.exe",
-  "sha512": "2522aa871a50d40a92159b9e2cc6bbbea9a429a82a43283c7ce0f70953a27c2a8444970096d58904e5314dd5542b93749b5f2ca833b2bd27c49e9f2f6d669ebd",
+  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.5/Comet-0.0.5-x64.exe",
+  "sha512": "c71f6a88b0256007bf1f06d3aa39e524bbb1ef4f4b497df46fd4b8dd0adc3630004968d35927acc2af0967c3a6a17c3dee2ab70ffd614a423e831e18afc2b8f1",
   "notes": [
-    "New Settings popup with a searchable sidebar, categories, category animations and an optional larger size.",
-    "Dark, Light and System theme modes with a wave transition, plus a corner rounding slider.",
-    "Liked Songs with a heart button, a like animation and a Liked Songs playlist.",
-    "Windowed lyrics controls can fade when the mouse leaves the lyrics view or when pressing G.",
-    "Balanced player bar with a centered play button and a switch to use the classic layout.",
-    "Fixed pinning to the taskbar and Start Menu."
+    "Playlist covers in the sidebar can show small badges for Comet Tail mixes, imported sources and offline playlists.",
+    "Added a compact playlist action bar that moves less-used actions into a More menu.",
+    "Settings option controls now use icons with tooltips where they fit, with text kept where it is clearer.",
+    "Added Flourishes animated action icons and a smooth play/pause shape morph. No UI sounds are played.",
+    "Added a Circular play buttons option and rounder play/pause icons across the app.",
+    "Player bar controls are larger and easier to see, and sidebar navigation icons have hover animations.",
+    "Pressing the player bar + button again now closes its menu."
   ]
 }
