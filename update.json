@@ -1,15 +1,10 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "date": "2027-01-01",
-  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.5/Comet-0.0.5-x64.exe",
-  "sha512": "c71f6a88b0256007bf1f06d3aa39e524bbb1ef4f4b497df46fd4b8dd0adc3630004968d35927acc2af0967c3a6a17c3dee2ab70ffd614a423e831e18afc2b8f1",
+  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.6/Comet-0.0.6-x64.exe",
+  "sha512": "d10c25958fafc86252b352172c6f511315c825685d1d7fe7226c6007d17653f6117cc1d9ea523e1983cee0dc06f8af28dec62319ec0929ef6e86a3b8188d63cc",
   "notes": [
-    "Playlist covers in the sidebar can show small badges for Comet Tail mixes, imported sources and offline playlists.",
-    "Added a compact playlist action bar that moves less-used actions into a More menu.",
-    "Settings option controls now use icons with tooltips where they fit, with text kept where it is clearer.",
-    "Added Flourishes animated action icons and a smooth play/pause shape morph. No UI sounds are played.",
-    "Added a Circular play buttons option and rounder play/pause icons across the app.",
-    "Player bar controls are larger and easier to see, and sidebar navigation icons have hover animations.",
-    "Pressing the player bar + button again now closes its menu."
+    "Fixed in-app updates failing with a file-locked error on installed builds. The update now swaps the EXE after Comet closes and relaunches it.",
+    "If an update still cannot be placed, Comet keeps the previous version and shows why."
   ]
 }
