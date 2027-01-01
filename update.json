@@ -1,9 +1,14 @@
 {
-  "version": "0.0.3",
-  "date": "2026-12-09",
-  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.3/Comet-0.0.3-x64.exe",
+  "version": "0.0.4",
+  "date": "2027-01-01",
+  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/v0.0.4/Comet-0.0.4-x64.exe",
+  "sha512": "2522aa871a50d40a92159b9e2cc6bbbea9a429a82a43283c7ce0f70953a27c2a8444970096d58904e5314dd5542b93749b5f2ca833b2bd27c49e9f2f6d669ebd",
   "notes": [
-    "Pressing F again after opening lyrics fullscreen now returns to the page you came from.",
-    "Instrumentals, remixes and live versions are no longer treated as the same song when adding them."
+    "New Settings popup with a searchable sidebar, categories, category animations and an optional larger size.",
+    "Dark, Light and System theme modes with a wave transition, plus a corner rounding slider.",
+    "Liked Songs with a heart button, a like animation and a Liked Songs playlist.",
+    "Windowed lyrics controls can fade when the mouse leaves the lyrics view or when pressing G.",
+    "Balanced player bar with a centered play button and a switch to use the classic layout.",
+    "Fixed pinning to the taskbar and Start Menu."
   ]
 }
