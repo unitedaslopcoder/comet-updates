@@ -1,10 +1,15 @@
 {
-  "version": "0.0.6",
-  "date": "2027-01-01",
-  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.6/Comet-0.0.6-x64.exe",
-  "sha512": "d10c25958fafc86252b352172c6f511315c825685d1d7fe7226c6007d17653f6117cc1d9ea523e1983cee0dc06f8af28dec62319ec0929ef6e86a3b8188d63cc",
+  "version": "0.0.7",
+  "date": "2027-01-02",
+  "url": "https://github.com/unitedaslopcoder/comet-updates/releases/download/0.0.7/Comet-0.0.7-x64.exe",
+  "sha512": "65a889ef7cb067388d4f708b25793af089d87a590bb29459cdc3119930f59ce1f14464b2376fa46672220b0b3e4591af46e013817f75ff673e64d8fb3f197b24",
   "notes": [
-    "Fixed in-app updates failing with a file-locked error on installed builds. The update now swaps the EXE after Comet closes and relaunches it.",
-    "If an update still cannot be placed, Comet keeps the previous version and shows why."
+    "Optional Comet Tail backgrounds for pages, the sidebar, the player bar and Settings.",
+    "New global tooltips with an adjustable delay and an on/off switch.",
+    "Ctrl+R reloads Comet, and Reload Comet is available in the tray menu.",
+    "Added Settings > Legal with Terms of Use, Privacy Policy, Copyright notices and a mandatory versioned agreement gate.",
+    "First-time setup now requires agreement, and Skip setup leaves Start with Windows off until enabled.",
+    "Added Settings > System with Windows Startup Apps registration as Comet, tray icon controls, minimize/close to tray and keep-playing-when-hidden options.",
+    "Fixed the Settings header divider alignment and the playlist play button showing Pause on another playlist."
   ]
 }
